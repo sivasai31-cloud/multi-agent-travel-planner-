@@ -1,0 +1,6 @@
+{
+  "name": "Wayfarer Multi-Agent Travel Planner",
+  "description": "Intelligent multi-agent travel planning workspace where five specialized AI agents collaborate to craft personalized, budget-verified itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
